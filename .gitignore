@@ -1,0 +1,25 @@
+# Build output
+target/
+build/
+out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+
+# Secrets and local config
+.env
+*.env
+application-local.yml
+application-local.properties
+
+# Logs
+*.log
